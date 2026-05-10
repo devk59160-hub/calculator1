@@ -1,0 +1,106 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+}
+
+/* Calculator Box */
+.container{
+  width: 330px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* Display */
+#calculator,
+#result{
+  width: 100%;
+  height: 50px;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  padding: 10px;
+  text-align: right;
+  font-size: 22px;
+  background: rgba(255,255,255,0.25);
+  color: #fff;
+}
+
+#result{
+  font-size: 26px;
+  font-weight: bold;
+}
+
+/* Buttons wrapper */
+.cover{
+  margin-top: 15px;
+}
+
+.cal-button{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+/* Buttons */
+.button{
+  height: 55px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: inset 0 0 5px rgba(255,255,255,0.3),
+              0 8px 15px rgba(0,0,0,0.25);
+}
+
+.button:hover{
+  transform: translateY(-2px);
+  background: rgba(255,255,255,0.35);
+}
+
+.button:active{
+  transform: scale(0.95);
+}
+
+/* Operator buttons */
+.button2,
+.button:nth-child(4){
+  background: linear-gradient(135deg,#ff9800,#ff5722);
+}
+
+.button2:hover{
+  background: linear-gradient(135deg,#ffa726,#ff7043);
+}
+
+/* Zero button */
+.with{
+  grid-column: span 2;
+}
+
+/* Clear button */
+.cal-button:first-child .button:first-child{
+  background: linear-gradient(135deg,#f44336,#e91e63);
+}
+
+.cal-button:first-child .button:first-child:hover{
+  background: linear-gradient(135deg,#ef5350,#ec407a);
+}
